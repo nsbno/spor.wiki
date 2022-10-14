@@ -4,7 +4,7 @@ Dokumentasjonen av Spor finner du på [hjemmesiden vår](https://spor.cloud.vy.n
 
 Ta kontakt med Per Øyvind Weum eller Kristofer Giltvedt Selbekk for å få en invitasjon til Sanity-installasjonen vår. Når du har fått tilgang, kan du gå til [spor.cloud.vy.no/studio](https://spor.cloud.vy.no/studio). Der vil du se noe ala det her:
 
-<img width="1792" alt="image" src="https://user-images.githubusercontent.com/1307267/195860100-e7b67daf-ce11-4d37-945c-f94bf7bfd3ae.png">
+<img width="1215" alt="image" src="https://user-images.githubusercontent.com/1307267/195860773-b9fabbbe-9bf2-407a-845c-1bddca946d41.png">
 
 ## Struktur
 
