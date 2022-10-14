@@ -58,3 +58,7 @@ Det kan være smart å kjøre denne expect-en flere ganger i samme test, i forsk
 Testing er vel og bra, men det er ingen poeng i å ha full testdekning. Det kommer til å komme i veien for refaktorering og skape mer trøbbel enn det er verdt.
 
 Istedenfor anbefaler vi at du skriver få, men brede tester som sjekker mesteparten av de viktigste kodeveiene med få linjer test.
+
+## Hvordan legger jeg til støtte for testing i pakker som ikke har det?
+
+Enn så lenge har ikke alle pakker støtte for testing. [Her er et eksempel](https://github.com/nsbno/spor/pull/495) på hvordan du kan legge det til.
