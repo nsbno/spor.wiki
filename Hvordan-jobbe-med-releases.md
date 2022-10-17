@@ -1,6 +1,6 @@
 Spor er tilgjengelige som forskjellige React-pakker. Versjonering og publisering av nye pakker gjøres gjennom et verktøy som heter [Changesets 🦋](https://github.com/changesets/changesets). Pakkeversjonene følger en standard som heter [semantisk versjonering](https://semver.org/) (eller SemVer om du har dårlig tid), som indikerer om en versjon er bakoverkompatibel med forrige versjon, eller om den inneholder noen nye features eller bugfikser.
 
-## Du har gjort en endring i en pakke – hva nå?
+## Når du endrer en pakke
 
 Når du har gjort en endring i en pakke som du vil at andre skal få nytte av, bør du lage et nytt changeset. Det gjør du ved å kjøre kommandoen:
 
@@ -18,7 +18,7 @@ Du får også beskjed om å skrive inn en melding til "changeloggen" i løpet av
 
 Når du er ferdig med å kjøre `npx changeset`, vil det bli lagt til en fil i `.changeset/`-mappen din, som du så skal committe. Du kan gjerne ha flere slike filer i samme pull request om du vil det.
 
-## Du har fått merget pull requestet ditt - hva nå?
+## Publisere nye versjoner.
 
 Når pull requestet ditt er merget, og du har hatt med noen changeset-filer, vil det automatisk bli opprettet en ny pull request kalt "Version Packages". Her vil man fortsette å legge til flere og flere changesets til man er klar til å lansere en ny versjon. Når du merger dette pull requestet vil nye versjoner bli publisert etter ~5 minutter.
 
