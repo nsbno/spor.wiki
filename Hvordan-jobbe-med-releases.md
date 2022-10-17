@@ -23,5 +23,6 @@ Når du er ferdig med å kjøre `npx changeset`, vil det bli lagt til en fil i `
 Når pull requestet ditt er merget, og du har hatt med noen changeset-filer, vil det automatisk bli opprettet en ny pull request kalt "Version Packages". Her vil man fortsette å legge til flere og flere changesets til man er klar til å lansere en ny versjon. Når du merger dette pull requestet vil nye versjoner bli publisert etter ~5 minutter.
 
 
-> **Note**
+> ℹ️ Info
+> 
 > Det kan være smart å slå sammen flere endringer i samme release – spesielt om det er snakk om en major eller minor versjonsbump.
