@@ -30,16 +30,16 @@ Et eksempel kan være en modal. Du kan ha en `Modal`, en `ModalOverlay`, en `Mod
 
 ### Spacing props
 
-Komponentene bør støtte å kunne få spesifisert såkalte spacing-props, som margin (og tidvis også padding). Det kan gjøres ved å spesifisere `SpacingProps<Theme>` (importert fra `@shopify/restyle`) i Props-typen:
+Komponentene bør støtte å kunne få spesifisert såkalte spacing-props, som margin (og tidvis også padding). Det kan gjøres ved å spesifisere `SpacingProps` (importert fra `app/spor`) i Props-typen:
 
 ```tsx
-type ExampleComponentProps = SpacingProps<Theme> & { children: React.ReactNode };
+type ExampleComponentProps = SpacingProps & { children: React.ReactNode };
 export const ExampleComponent = (props: ExampleComponentProps) => {
   return <Box {...props}> {...} </Box>
 }
 ```
 
-Husk å spreade disse spacing propsa til riktig element. Som regel er det en ytre `<Box />`-komponent (importeres fra `app/spor`).
+Husk å spreade disse spacing propsa til riktig element. Som regel er det en ytre `<Box />`-komponent (importeres fra `app/spor`). Det finnes også tilsvarende props-typer for layout props, positioning props osv.
 
 ### Styling
 
